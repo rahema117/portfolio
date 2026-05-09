@@ -6,9 +6,9 @@ import { useLanguage } from '../../context/LanguageContext';
 import { translations } from '../../locales/translations';
 
 const baseExperienceData = [
-  { icon: <FiBriefcase className="w-4 h-4" />, logo: '/public/images/digilians.png' },
-  { icon: <FiBriefcase className="w-4 h-4" />, logo: '/public/images/route.png' },
-  { icon: <FiBriefcase className="w-4 h-4" />, logo: '/public/images/iti.png' }
+  { icon: <FiBriefcase className="w-4 h-4" />, logo: 'digilians.png' },
+  { icon: <FiBriefcase className="w-4 h-4" />, logo: 'route.png' },
+  { icon: <FiBriefcase className="w-4 h-4" />, logo: 'iti.png' }
 ];
 
 const Experience = () => {

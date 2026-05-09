@@ -42,7 +42,7 @@ const Hero = () => {
                 {t('hero.viewProjects')}
               </Link>
               <a
-                href="/public/MY CV.pdf"
+                href="MY CV.pdf"
                 download
                 className="cursor-pointer w-full sm:w-auto px-8 py-3 rounded-full border-2 border-primary-dark dark:border-primary-light text-primary-dark dark:text-primary-light font-bold hover:bg-primary-dark hover:text-white dark:hover:bg-primary-light dark:hover:text-gray-900 hover:-translate-y-1 transition-all duration-300 ease-in-out text-center flex justify-center items-center gap-2 shadow-lg hover:shadow-primary-dark/20"
               >

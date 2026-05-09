@@ -44,7 +44,7 @@ const Education = () => {
                     <span>{t('education.university')}</span>
                   </div>
                 </div>
-                <img src="/public/images/azhar.jpg" alt="University Logo" className="w-16 h-16 object-contain hidden sm:block bg-white rounded-md p-1 border border-gray-200 dark:border-gray-700 shadow-sm" title="Add azhar.png to public directory" />
+                <img src="azhar.jpg" alt="University Logo" className="w-16 h-16 object-contain hidden sm:block bg-white rounded-md p-1 border border-gray-200 dark:border-gray-700 shadow-sm" title="Add azhar.png to public directory" />
               </div>
 
               <div className="space-y-4 text-sm md:text-base leading-relaxed">
@@ -95,7 +95,7 @@ const Education = () => {
                   >
                     <FiExternalLink className="text-sm transform rtl:-scale-x-100" />
                   </a>
-                  <img src="/public/images/digilians.png" alt="Digilians Logo" className="w-16 h-16 object-contain hidden sm:block bg-white rounded-md p-1 border border-gray-200 dark:border-gray-700 shadow-sm relative z-10" title="Add digilians.png to public directory" />
+                  <img src="digilians.png" alt="Digilians Logo" className="w-16 h-16 object-contain hidden sm:block bg-white rounded-md p-1 border border-gray-200 dark:border-gray-700 shadow-sm relative z-10" title="Add digilians.png to public directory" />
                 </div>
               </div>
 

@@ -6,15 +6,15 @@ import { translations } from '../../locales/translations';
 
 const baseProjects = [
   {
-    image: '/public/images/project3.png',
+    image: 'project3.png',
     demo: 'https://lumiere-1dlw.vercel.app/'
   },
   {
-    image: '/public/images/project5.png',
+    image: 'project5.png',
     demo: 'https://rahema117.github.io/to-do-app/'
   },
   {
-    image: '/public/images/project4.png',
+    image: 'project4.png',
     demo: 'https://lumiere-orpin-three.vercel.app/'
   }
 ];
